@@ -1,0 +1,10 @@
+Model,Validation,R2,RMSE,MAE,MAPE_%
+Linear Regression,Random 5-fold CV,0.199,173.94,128.8,30.448
+Linear Regression,Leave-One-Year-Out CV,0.135,180.76,135.258,32.272
+Linear Regression,Time split (test 2019+),0.23,110.458,87.408,16.181
+Random Forest,Random 5-fold CV,0.381,152.837,114.079,26.594
+Random Forest,Leave-One-Year-Out CV,0.315,160.816,116.789,28.203
+Random Forest,Time split (test 2019+),0.214,111.591,94.786,18.004
+XGBoost,Random 5-fold CV,0.345,157.231,117.321,26.867
+XGBoost,Leave-One-Year-Out CV,0.242,169.16,124.157,29.822
+XGBoost,Time split (test 2019+),-0.081,130.878,108.202,20.579

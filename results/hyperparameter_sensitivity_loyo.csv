@@ -1,0 +1,15 @@
+model,setting,LOYO_R2
+RF,"min_samples_leaf=1, n_estimators=200",0.319
+RF,"min_samples_leaf=1, n_estimators=500",0.319
+RF,"min_samples_leaf=3, n_estimators=200",0.312
+RF,"min_samples_leaf=3, n_estimators=500",0.315
+RF,"min_samples_leaf=5, n_estimators=200",0.312
+RF,"min_samples_leaf=5, n_estimators=500",0.314
+RF,"min_samples_leaf=10, n_estimators=200",0.3
+RF,"min_samples_leaf=10, n_estimators=500",0.304
+XGB,"max_depth=2, lr=0.03, n_estimators=300",0.251
+XGB,"max_depth=3, lr=0.03, n_estimators=300",0.242
+XGB,"max_depth=4, lr=0.03, n_estimators=300",0.247
+XGB,"max_depth=3, lr=0.05, n_estimators=300",0.229
+XGB,"max_depth=3, lr=0.01, n_estimators=300",0.277
+XGB,"max_depth=3, lr=0.03, n_estimators=600",0.218
